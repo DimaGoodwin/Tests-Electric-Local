@@ -1,0 +1,10 @@
+services:
+  electric:
+    image: electricsql/electric:1.0.0
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: "postgresql://postgres:1@host.docker.internal:5432/test"
+      ELECTRIC_INSECURE: "true"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
