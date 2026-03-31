@@ -3,14 +3,13 @@ import { useShape } from '@electric-sql/react'
 import './App.css'
 
 const API_URL = 'http://localhost:5000/api/items'
-const ELECTRIC_URL = 'http://localhost:3000/v1/shape'
+const ELECTRIC_URL = 'http://localhost:5000/api/shape/elastic_test'
 
 function App() {
   const [newText, setNewText] = useState('')
 
   const { data: items } = useShape({
     url: ELECTRIC_URL,
-    params: { table: 'elastic_test' },
   })
 
   const addItem = async () => {
